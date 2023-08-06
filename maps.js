@@ -22,3 +22,4 @@ for(let i of map1){
 }
 
 console.log(map1.values()) // values return a map iterator object
+console.log(map1.size+ "hello")

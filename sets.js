@@ -8,4 +8,4 @@ for(let i of set){
 }
 
 set.delete(7) // deletes value that is specified if it exists returns a boolean on whether or not it existed
-
+console.log(set.size + "hello")

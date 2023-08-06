@@ -7,5 +7,5 @@ const typeIs = (input) => {
   return type ?? (new Error("unknownType"))
 
 };
-
-
+let m="jjj"
+console.log(typeIs())

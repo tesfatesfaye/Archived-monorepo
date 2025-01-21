@@ -13,7 +13,7 @@
 let json='{"age":30}'
 let user=JSON.parse(json)
 try{
-    if(!user.jew){
+    if(!user.person){
         throw new SyntaxError("Incomplete data:no name")
     }
     console.log(user.name)

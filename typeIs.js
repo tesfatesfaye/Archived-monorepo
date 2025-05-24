@@ -9,3 +9,4 @@ const typeIs = (input) => {
 };
 let m="jjj"
 console.log(typeIs())
+console.log("test")
